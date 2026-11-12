@@ -1,16 +1,147 @@
-<h4 align="left">
- Hi there 👋🏾
-</h4>
-<p align="left">
-My name is Raghav Satyadev, and I am a Freelance Android Developer developing apps using Java/Kotlin since 2016.
-<h5 align="left">
+<div align="center">
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=raghavsatyadev&theme=gotham&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=38d252&icon_color=1f6fea&text_color=fefefe)](https://github.com/raghavsatyadev?tab=repositories)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img alt="Hi, I'm Raghav Satyadev, Senior Android Engineer building on-device AI" src="assets/hero-light.svg" width="900" />
+</picture>
 
-<h3>Where to find me</h3>
-<a href="https://twitter.com/RJSatyadev" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/rjsatyadev" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.upwork.com/freelancers/rjsatyadev" target="_blank"><img alt="Upwork" src="https://img.shields.io/badge/UpWork-6FDA44?style=for-the-badge&logo=Upwork&logoColor=white" /></a>
+<a href="https://raghavsatyadev.github.io/"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="48" /></a>&nbsp;<a href="https://www.linkedin.com/in/rjsatyadev/"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="48" /></a>&nbsp;<a href="https://raghavsatyadev.github.io/blog/"><img alt="Blog" src="assets/btn-blog.svg" height="48" /></a>&nbsp;<a href="https://www.upwork.com/freelancers/rjsatyadev"><img alt="Upwork" src="assets/btn-upwork.svg" height="48" /></a>
+
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### 🧑🏾‍💻 About me
+
+I build Android apps, and lately the **on-device LLM** assistants that run inside them. At
+[Infocusp](https://www.infocusp.com/) I work on the chat and voice UI and on-device tools of a consumer voice assistant, plus
+the Python pipelines that evaluate it. I work **AI-first**: agentic workflows that reproduce, fix and
+verify bugs on real devices.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img alt="10 years of Android; 420+ commits with Claude Code since September 2026" src="assets/stats-light.svg" width="900" />
+</picture>
+
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### 🚀 Flagship: [JobFinder](https://github.com/raghavsatyadev/JobFinder)
+
+> **Be one of the first to apply.** JobFinder checks your saved searches on LinkedIn, Indeed, Glassdoor
+> and a dozen other boards, shows new jobs as soon as they're posted, lets a **local AI** filter out the
+> ones you don't want, and scores your resume against the rest. No account, no server, no telemetry.
+
+`Compose Multiplatform` · `Room` · `Koin` · `Ktor` · `JCEF` · `Ollama` · `MCP server` · `Browser extension`
+
+<a href="https://github.com/raghavsatyadev/JobFinder/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-Windows%20·%20Linux%20·%20Android-3DDC84?style=flat-square&logo=github" /></a>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### 📱 Android work
+
+Most of what I build lives on Android, and lately on everything Android touches: TVs, watches, desktops.
+A few recent ones, each with installable builds on GitHub Releases:
+
+- 📺 **[TVFreedom](https://github.com/raghavsatyadev/TVFreedom)**: your phone finds any Android TV on the Wi-Fi (mDNS) and switches off
+  its ads, tracking and auto-installed apps over wireless adb, using community debloat lists. You review
+  every change, a safety guard never touches what the TV needs, and **Restore** undoes it all. No PC, no root.
+- 🧰 **[AndroidWorld](https://github.com/raghavsatyadev/AndroidWorld)**: my desktop cockpit for Android devices and emulators, in
+  Compose Desktop. Logcat, an app inspector with a SharedPreferences and SQLite editor, quick toggles, scrcpy
+  screen share, AVD management, plus an **MCP server** so coding agents can see and drive the device.
+- ✍️ **[GrammarFix](https://github.com/raghavsatyadev/GrammarFix)**: a Grammarly-style keyboard companion built in three days. An
+  **on-device Qwen3** model (llama.cpp) fixes text in any app, so nothing you type leaves the phone.
+- ⌚ **[CameraButton](https://github.com/raghavsatyadev/CameraButton)**: a Wear OS app that pairs with the phone as a Bluetooth keyboard
+  and presses the shutter in its own camera app. Nothing to install on the phone; self-timer included.
+- 🏏 **[Simple Cricket Umpire Scorer](https://github.com/raghavsatyadev/SimpleCricketUmpireScorer)**: an offline scorer with tally-counter
+  controls, rebuilt in **Compose Multiplatform** with Material 3 Expressive motion and shared-element transitions.
+- 🎵 **[BulkYoutubeSearch](https://github.com/raghavsatyadev/BulkYoutubeSearch)**: searches YouTube for a whole song list at once and keeps
+  a found-songs library with filters, sorting and a full-screen player. Jetpack Compose + Room.
+
+**Library:** [MoreApps](https://github.com/raghavsatyadev/MoreApps) ⭐ 4 (Maven Central: cross-promote your apps and force soft or hard
+updates) ·
+fixes in [adb-idea](https://github.com/pbreault/adb-idea) and [first2apply](https://github.com/beastx-ro/first2apply) used by 2,000+ developers.
+
+### 🔧 Beyond the phone
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| 🤖 [**DevExAI**](https://github.com/raghavsatyadev/DevExAI) | A team's AI toolsmith: post an idea in Slack, it checks, plans, builds, reviews and publishes the tool. Slide deck to working pipeline in three days, 164 tests. | Python · Claude · Slack |
+| ⚙️ [**agent-workflow**](https://github.com/raghavsatyadev/agent-workflow) | My AI coding setup for Claude Code: skills, hooks, plugins, MCP servers and a code graph that keep agents fast and cheap on Android repos. | JavaScript · Shell |
+| 💾 [**PhoneBackup**](https://github.com/raghavsatyadev/PhoneBackup) | Backs up an Android phone over adb with a live web dashboard, resume after a dropped cable and one-click retry. | Go · adb |
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### 🧪 Toolbox
+
+<p>
+<img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+<img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+<img alt="Compose Multiplatform" src="https://img.shields.io/badge/Compose%20Multiplatform-000000?style=flat-square&logo=kotlin&logoColor=white" />
+<img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+<img alt="Wear OS" src="https://img.shields.io/badge/Wear%20OS-4285F4?style=flat-square&logo=wearos&logoColor=white" />
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+<img alt="Ktor" src="https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white" />
+<img alt="Room" src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=sqlite&logoColor=white" />
+<img alt="Hilt" src="https://img.shields.io/badge/Hilt%20·%20Koin-FF6F00?style=flat-square&logo=dagger&logoColor=white" />
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+</p>
+<p>
+<img alt="On-device LLMs" src="https://img.shields.io/badge/On--device%20LLMs-111111?style=flat-square&logo=llama&logoColor=white" />
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img alt="TensorFlow Lite" src="https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img alt="MCP" src="https://img.shields.io/badge/MCP-5A67D8?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
 
-Profile Design Inspired by https://github.com/Madonahs
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### ✍️ Latest writing
+
+- [**Two Months, 11 Projects, ~320 Commits: What I Built with Claude Code**](https://raghavsatyadev.github.io/blog/two-months-with-claude-code/): what got built, what worked, and the plugins, skills and hooks that keep the AI fast and cheap.
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+<div align="center">
+
+**Android, Compose Multiplatform or on-device AI: happy to talk.**
+
+<a href="https://www.linkedin.com/in/rjsatyadev/">Connect on LinkedIn</a> · <a href="https://raghavsatyadev.github.io/">raghavsatyadev.github.io</a>
+
+</div>
