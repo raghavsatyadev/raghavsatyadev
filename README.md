@@ -124,7 +124,10 @@ Most of what I build lives on Android and Compose Multiplatform across phones, d
 
 ### ✍️ Latest writing
 
-- [**Two Months, 11 Projects, ~320 Commits: What I Built with Claude Code**](https://raghavsatyadev.github.io/blog/two-months-with-claude-code/): what got built, what worked, and the plugins, skills and hooks that keep the AI fast and cheap.
+<!-- BLOG-POSTS:START -->
+- [**Agent Workflow: One Setup for Claude Code and Antigravity**](https://raghavsatyadev.github.io/blog/agent-workflow/): How agent-workflow shares one setup across Claude Code and Antigravity, delegates work between them, uses a local model to save quota and tracks what is left.
+- [**Two Months, 11 Projects, ~320 Commits: What I Built with Claude Code**](https://raghavsatyadev.github.io/blog/two-months-with-claude-code/): Eleven side projects, about 320 commits and the plugins, skills and hooks I built around Claude Code between August and October 2026.
+<!-- BLOG-POSTS:END -->
 
 <div align="center">
 <picture>

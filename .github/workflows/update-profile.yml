@@ -1,0 +1,31 @@
+name: Update profile stats & blog posts
+
+on:
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh stats SVGs and README
+        run: python scripts/update_profile.py
+      - name: Commit changes
+        run: |
+          git add README.md assets/stats-dark.svg assets/stats-light.svg
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Update dynamic profile stats and latest posts"
+          git push

@@ -104,11 +104,11 @@ def hero(t):
 '''
 
 
-def stats(t):
+def stats(t, years="10", commits_label="1.7k+"):
     w, h = 900, 120
     items = [
-        ("10", "years of Android", None, t['primary_c'], t['primary'], "cookie"),
-        ("1.7k+", "commits with AI agents since Sep 2026",
+        (str(years), "years of Android", None, t['primary_c'], t['primary'], "cookie"),
+        (str(commits_label), "commits with AI agents since Sep 2026",
          "Claude Code · Antigravity · now T3 Code", t['tertiary_c'], t['tertiary'], "flower"),
     ]
     els = []
@@ -132,7 +132,7 @@ def stats(t):
 {text_el}
 </g>''')
         x += bw + 16
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="10 years of Android; 1.7k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{years} years of Android; {commits_label} commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)">
 <style>
   .chip {{ animation: pop .9s cubic-bezier(.34,1.56,.64,1) both; transform-box: fill-box; transform-origin:center }}
   @keyframes pop {{ from {{ transform: scale(.5); opacity:0 }} to {{ transform: scale(1); opacity:1 }} }}
