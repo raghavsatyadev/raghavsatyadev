@@ -27,7 +27,7 @@ verify bugs on real devices.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="10 years of Android; 420+ commits with Claude Code since September 2026" src="assets/stats-light.svg" width="900" />
+  <img alt="10 years of Android; 1.7k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)" src="assets/stats-light.svg" width="900" />
 </picture>
 
 </div>
@@ -56,37 +56,30 @@ verify bugs on real devices.
 </picture>
 </div>
 
-### 📱 Android work
+### 📱 Compose Multiplatform & Android apps
 
-Most of what I build lives on Android, and lately on everything Android touches: TVs, watches, desktops.
-A few recent ones, each with installable builds on GitHub Releases:
+Most of what I build lives on Android and Compose Multiplatform across phones, desktops, TVs and watches, each with installable builds on GitHub Releases:
 
-- 📺 **[TVFreedom](https://github.com/raghavsatyadev/TVFreedom)**: your phone finds any Android TV on the Wi-Fi (mDNS) and switches off
-  its ads, tracking and auto-installed apps over wireless adb, using community debloat lists. You review
-  every change, a safety guard never touches what the TV needs, and **Restore** undoes it all. No PC, no root.
-- 🧰 **[AndroidWorld](https://github.com/raghavsatyadev/AndroidWorld)**: my desktop cockpit for Android devices and emulators, in
-  Compose Desktop. Logcat, an app inspector with a SharedPreferences and SQLite editor, quick toggles, scrcpy
-  screen share, AVD management, plus an **MCP server** so coding agents can see and drive the device.
-- ✍️ **[GrammarFix](https://github.com/raghavsatyadev/GrammarFix)**: a Grammarly-style keyboard companion built in three days. An
-  **on-device Qwen3** model (llama.cpp) fixes text in any app, so nothing you type leaves the phone.
-- ⌚ **[CameraButton](https://github.com/raghavsatyadev/CameraButton)**: a Wear OS app that pairs with the phone as a Bluetooth keyboard
-  and presses the shutter in its own camera app. Nothing to install on the phone; self-timer included.
-- 🏏 **[Simple Cricket Umpire Scorer](https://github.com/raghavsatyadev/SimpleCricketUmpireScorer)**: an offline scorer with tally-counter
-  controls, rebuilt in **Compose Multiplatform** with Material 3 Expressive motion and shared-element transitions.
-- 🎵 **[BulkYoutubeSearch](https://github.com/raghavsatyadev/BulkYoutubeSearch)**: searches YouTube for a whole song list at once and keeps
-  a found-songs library with filters, sorting and a full-screen player. Jetpack Compose + Room.
+- 💾 **[PhoneBackup](https://github.com/raghavsatyadev/PhoneBackup)** *(Desktop Server + Android)*: copies Android folders to your PC over USB or Wi-Fi with pause and resume, plus private Wi-Fi photo sharing into albums with optional local AI organizing.
+- 🧰 **[AndroidWorld](https://github.com/raghavsatyadev/AndroidWorld)** *(Compose Desktop)*: my desktop cockpit for Android devices and emulators. Logcat, an app inspector with a SharedPreferences and SQLite editor, quick toggles, scrcpy screen share, AVD management, plus an **MCP server** so coding agents can see and drive the device.
+- 💳 **[CashbackPicker](https://github.com/raghavsatyadev/CashbackPicker)**: scans any UPI QR code or link and ranks your RuPay credit cards and UPI apps by real rupee cashback, tracking monthly caps, milestones and annual fee waivers locally on-device.
+- 🎵 **[OpenPlayer](https://github.com/raghavsatyadev/OpenPlayer)**: an offline-first open-source music player for local files and self-hosted Navidrome, Subsonic or Jellyfin libraries, powered by Media3 and FFmpeg with zero tracking SDKs.
+- 📺 **[TVFreedom](https://github.com/raghavsatyadev/TVFreedom)**: finds any Android TV or Fire TV on Wi-Fi (mDNS) and switches off its ads, tracking and auto-installed apps over wireless adb using community debloat lists. You review every change, a safety guard protects system essentials, and **Restore** undoes it all. No PC, no root.
+- ✍️ **[GrammarFix](https://github.com/raghavsatyadev/GrammarFix)**: a Grammarly-style writing companion powered by an **on-device Qwen3** model (llama.cpp) that fixes text in any app, so nothing you type leaves the device.
+- 🏏 **[Simple Cricket Umpire Scorer](https://github.com/raghavsatyadev/SimpleCricketUmpireScorer)**: an offline tap-per-ball scorer in **Compose Multiplatform** with Material 3 Expressive motion, shared-element transitions, run rates and chase tracking.
+- 🎧 **[BulkYoutubeSearch](https://github.com/raghavsatyadev/BulkYoutubeSearch)**: turns a list of song names into a playable YouTube library with background lookup, artist filters and picture-in-picture playback.
+- ⌚ **[CameraButton](https://github.com/raghavsatyadev/CameraButton)** *(Wear OS)*: pairs with the phone as a Bluetooth keyboard and presses the shutter in its own camera app. Nothing to install on the phone; self-timer included.
 
-**Library:** [MoreApps](https://github.com/raghavsatyadev/MoreApps) ⭐ 4 (Maven Central: cross-promote your apps and force soft or hard
-updates) ·
-fixes in [adb-idea](https://github.com/pbreault/adb-idea) and [first2apply](https://github.com/beastx-ro/first2apply) used by 2,000+ developers.
+**Library & OSS:** [MoreApps](https://github.com/raghavsatyadev/MoreApps) ⭐ 4 (Compose Multiplatform library on Maven Central to cross-promote apps and trigger soft or hard updates) · fixes in [adb-idea](https://github.com/pbreault/adb-idea) and [first2apply](https://github.com/beastx-ro/first2apply) used by 2,000+ developers.
 
-### 🔧 Beyond the phone
+### 🔧 Tools, plugins & beyond
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| ⚙️ [**agent-workflow**](https://github.com/raghavsatyadev/agent-workflow) | My AI coding setup for Claude Code, Antigravity and T3 Code: skills, hooks, plugins, MCP servers and a code graph that keep agents fast and cheap on Android and CMP repos. | JavaScript · Shell |
+| 🔌 [**adb-menu**](https://github.com/raghavsatyadev/adb-menu) | Android Studio & IntelliJ IDEA plugin for one-click ADB commands, deep link sender, permission/radio toggles and Flutter/RN support ([Marketplace](https://plugins.jetbrains.com/plugin/28868-adb-menu)). | Kotlin · IntelliJ Platform |
+| 🎛️ [**DeskDeck**](https://github.com/raghavsatyadev/DeskDeck) | Zero-dependency Windows server + mobile PWA web deck to open and close desktop apps, control PC power and unlock Windows over local Wi-Fi. | Node.js · Web PWA |
 | 🤖 [**DevExAI**](https://github.com/raghavsatyadev/DevExAI) | A team's AI toolsmith: post an idea in Slack, it checks, plans, builds, reviews and publishes the tool. Slide deck to working pipeline in three days, 164 tests. | Python · Claude · Slack |
-| ⚙️ [**agent-workflow**](https://github.com/raghavsatyadev/agent-workflow) | My AI coding setup for Claude Code: skills, hooks, plugins, MCP servers and a code graph that keep agents fast and cheap on Android repos. | JavaScript · Shell |
-| 💾 [**PhoneBackup**](https://github.com/raghavsatyadev/PhoneBackup) | Backs up an Android phone over adb with a live web dashboard, resume after a dropped cable and one-click retry. | Go · adb |
 
 <div align="center">
 <picture>
@@ -114,7 +107,9 @@ fixes in [adb-idea](https://github.com/pbreault/adb-idea) and [first2apply](http
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img alt="TensorFlow Lite" src="https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
 <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+<img alt="T3 Code" src="https://img.shields.io/badge/T3%20Code-18181B?style=flat-square&logoColor=white" />
 <img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img alt="Antigravity" src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square&logo=google&logoColor=white" />
 <img alt="MCP" src="https://img.shields.io/badge/MCP-5A67D8?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
 <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
 <img alt="GitHub Actions" src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />

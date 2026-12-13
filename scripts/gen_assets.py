@@ -62,7 +62,7 @@ def morph(cx, cy, r, seq, dur, fill, rot_dur, delay=0.0, opacity=1.0, reverse=Fa
 def hero(t):
     w, h = 900, 300
     roles = ["Senior Android Engineer", "Building on-device AI",
-             "Kotlin · Compose · Multiplatform", "Shipping with Claude Code"]
+             "Kotlin · Compose · Multiplatform", "Shipping with AI coding agents"]
     step = 3.0
     total = step * len(roles)
     role_els = []
@@ -106,21 +106,33 @@ def hero(t):
 
 def stats(t):
     w, h = 900, 120
-    items = [("10", "years of Android", t['primary_c'], t['primary'], "cookie"),
-             ("420+", "commits with Claude Code since Sep 2026", t['tertiary_c'], t['tertiary'], "flower")]
+    items = [
+        ("10", "years of Android", None, t['primary_c'], t['primary'], "cookie"),
+        ("1.7k+", "commits with AI agents since Sep 2026",
+         "Claude Code · Antigravity · now T3 Code", t['tertiary_c'], t['tertiary'], "flower"),
+    ]
     els = []
     widths = [300, 584]
     x = 0
-    for i, ((num, label, fill, ink, kind), bw) in enumerate(zip(items, widths)):
+    for i, ((num, label, sub, fill, ink, kind), bw) in enumerate(zip(items, widths)):
         d = 0.2 + i * 0.25
+        num_size = 22 if len(num) < 3 else (18 if len(num) <= 4 else 16)
+        num_y = 68 if num_size >= 18 else 66
+        if sub:
+            text_el = (
+                f'  <text x="{x + 104}" y="54" font-family="{FONT}" font-size="20" font-weight="500" fill="{t["on"]}">{label}</text>\n'
+                f'  <text x="{x + 104}" y="79" font-family="{FONT}" font-size="14" font-weight="500" fill="{t["muted"]}">{sub}</text>'
+            )
+        else:
+            text_el = f'  <text x="{x + 104}" y="67" font-family="{FONT}" font-size="20" font-weight="500" fill="{t["on"]}">{label}</text>'
         els.append(f'''<g class="chip" style="animation-delay:{d}s">
   <rect x="{x}" y="10" width="{bw}" height="100" rx="50" fill="{t['container']}"/>
   {morph(x + 54, 60, 34, [kind, "circle", "clover", "sunny"], 10, fill, 30 + 6 * i, delay=d)}
-  <text x="{x + 54}" y="68" text-anchor="middle" font-family="{FONT}" font-size="{22 if len(num) < 3 else 18}" font-weight="700" fill="{ink}">{num}</text>
-  <text x="{x + 104}" y="67" font-family="{FONT}" font-size="20" font-weight="500" fill="{t['on']}">{label}</text>
+  <text x="{x + 54}" y="{num_y}" text-anchor="middle" font-family="{FONT}" font-size="{num_size}" font-weight="700" fill="{ink}">{num}</text>
+{text_el}
 </g>''')
         x += bw + 16
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="10 years of Android; 420+ commits with Claude Code since September 2026">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="10 years of Android; 1.7k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)">
 <style>
   .chip {{ animation: pop .9s cubic-bezier(.34,1.56,.64,1) both; transform-box: fill-box; transform-origin:center }}
   @keyframes pop {{ from {{ transform: scale(.5); opacity:0 }} to {{ transform: scale(1); opacity:1 }} }}
