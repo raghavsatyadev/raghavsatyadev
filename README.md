@@ -68,9 +68,10 @@ Most of what I build lives on Android and Compose Multiplatform across phones, d
 - ✍️ **[GrammarFix](https://github.com/raghavsatyadev/GrammarFix)**: a Grammarly-style writing companion powered by an **on-device Qwen3** model (llama.cpp) that fixes text in any app, so nothing you type leaves the device.
 - 🏏 **[Simple Cricket Umpire Scorer](https://github.com/raghavsatyadev/SimpleCricketUmpireScorer)**: an offline tap-per-ball scorer in **Compose Multiplatform** with Material 3 Expressive motion, shared-element transitions, run rates and chase tracking.
 - 🎧 **[BulkYoutubeSearch](https://github.com/raghavsatyadev/BulkYoutubeSearch)**: turns a list of song names into a playable YouTube library with background lookup, artist filters and picture-in-picture playback.
+- 🛡️ **[WardenPlus](https://github.com/raghavsatyadev/WardenPlus)** *(Android + Desktop helper)*: switches off Developer options, USB and wireless debugging and accessibility services while a banking, payment or ID app is open, then puts each one back exactly as it was when you leave.
 - ⌚ **[CameraButton](https://github.com/raghavsatyadev/CameraButton)** *(Wear OS)*: pairs with the phone as a Bluetooth keyboard and presses the shutter in its own camera app. Nothing to install on the phone; self-timer included.
 
-**Library & OSS:** [MoreApps](https://github.com/raghavsatyadev/MoreApps) ⭐ 4 (Compose Multiplatform library on Maven Central to cross-promote apps and trigger soft or hard updates) · fixes in [adb-idea](https://github.com/pbreault/adb-idea) and [first2apply](https://github.com/beastx-ro/first2apply) used by 2,000+ developers.
+**Library & OSS:** [AppKit](https://github.com/raghavsatyadev/AppKit) (the 19-module Compose Multiplatform kit and shared Gradle version catalog behind all these apps: diagnostics, light/dark theme with a circular reveal, a GitHub Releases updater kept out of Play builds, desktop window and tray, LAN discovery, backup encryption, Navigation 3 motion and sample mode) · [MoreApps](https://github.com/raghavsatyadev/MoreApps) ⭐ 4 (Compose Multiplatform library on Maven Central to cross-promote apps and trigger soft or hard updates) · fixes in [adb-idea](https://github.com/pbreault/adb-idea) and [first2apply](https://github.com/beastx-ro/first2apply) used by 2,000+ developers.
 
 ### 🔧 Tools, plugins & beyond
 
