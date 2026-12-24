@@ -27,7 +27,7 @@ verify bugs on real devices.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img alt="10 years of Android; 2.6k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)" src="assets/stats-light.svg" width="900" />
+  <img alt="10 years of Android; 2.7k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)" src="assets/stats-light.svg" width="900" />
 </picture>
 
 </div>
