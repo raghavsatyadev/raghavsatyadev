@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Raghav Satyadev, Android &amp; On-Device AI">
+<rect x="1" y="1" width="1198" height="398" rx="18" fill="#FAF7F2" stroke="#DDD5C6" stroke-width="2"/>
+<rect x="64" y="70" width="584" height="46" rx="23" fill="none" stroke="#DDD5C6" stroke-width="1.5"/>
+<circle cx="90" cy="93" r="5" fill="#A4481F"/>
+<text x="106" y="100" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="21" fill="#57534B">10+ Years Android · Compose Multiplatform · Local AI</text>
+<text x="60" y="218" font-family="Georgia,'Times New Roman',serif" font-size="82" letter-spacing="-1" fill="#1B1A17">Raghav Satyadev</text>
+<text x="64" y="288" font-family="Georgia,'Times New Roman',serif" font-size="54" font-style="italic" fill="#A4481F">Android &amp; On-Device AI</text>
+<path d="M64 328h120" stroke="#1B1A17" stroke-width="2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M800 40v320M840 40v320M880 40v320M920 40v320M960 40v320M1000 40v320M1040 40v320M1080 40v320M1120 40v320M1160 40v320M780 80h390M780 120h390M780 160h390M780 200h390M780 240h390M780 280h390M780 320h390" stroke="#DDD5C6" stroke-width=".8" opacity=".55"/>
+<rect x="840" y="64" width="150" height="272" rx="28" fill="#FAF7F2" stroke="#1B1A17" stroke-width="1.6"/>
+<rect x="850" y="74" width="130" height="252" rx="19" stroke="#1B1A17" stroke-width=".8" opacity=".5"/>
+<path d="M895 88h40" stroke="#1B1A17" stroke-width="1.6"/>
+<path d="M868 118h70M868 134h94M868 150h52M868 262h94M868 278h64" stroke="#57534B" stroke-width="1.4" opacity=".6"/>
+<path d="M786 200h62c10 0 10-30 20-30s10 62 20 62 10-96 20-96 10 118 20 118 10-78 20-78 10 40 20 40 8-16 16-16h50" stroke="#A4481F" stroke-width="2.2"/>
+<path d="M1040 130L1096 100M1040 130L1096 165M1040 130L1096 235M1040 130L1096 300M1040 200L1096 100M1040 200L1096 165M1040 200L1096 235M1040 200L1096 300M1040 270L1096 100M1040 270L1096 165M1040 270L1096 235M1040 270L1096 300M1096 100L1148 160M1096 100L1148 240M1096 165L1148 160M1096 165L1148 240M1096 235L1148 160M1096 235L1148 240M1096 300L1148 160M1096 300L1148 240" stroke="#57534B" stroke-width=".8" opacity=".55"/>
+<g fill="#FAF7F2" stroke="#1B1A17" stroke-width="1.4"><circle cx="1040" cy="130" r="6"/><circle cx="1040" cy="200" r="6"/><circle cx="1040" cy="270" r="6"/><circle cx="1096" cy="100" r="6"/><circle cx="1096" cy="165" r="6"/><circle cx="1096" cy="235" r="6"/><circle cx="1096" cy="300" r="6"/><circle cx="1148" cy="160" r="6"/><circle cx="1148" cy="240" r="6"/></g>
+<circle cx="1096" cy="165" r="6" fill="#A4481F"/>
+<path d="M840 356h150M840 350v12M990 350v12" stroke="#57534B" stroke-width="1"/>
+</g>
+</svg>
