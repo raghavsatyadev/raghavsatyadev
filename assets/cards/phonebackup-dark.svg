@@ -1,18 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="PhoneBackup: Wi-Fi sync. Private albums.">
-<rect x=".75" y=".75" width="358.5" height="198.5" rx="14" fill="#121C1D" stroke="#343843" stroke-width="1.5"/>
-<text x="24" y="62" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#EEE9DF">Phone</text>
-<text x="24" y="100" font-family="Georgia,'Times New Roman',serif" font-size="34" font-style="italic" fill="#7FCBC0">Backup</text>
-<g fill="#ADA79C" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-<g fill="none">
-<rect x="212" y="42" width="40" height="76" rx="8" stroke="#ADA79C"/>
-<path d="M225 49h14M224 110h16" stroke="#ADA79C" opacity=".6"/>
-<path d="M260 70q8 10 0 20M269 63q14 17 0 34M278 56q20 24 0 48" stroke="#7FCBC0"/>
-<rect x="288" y="42" width="48" height="84" rx="7" stroke="#ADA79C" opacity=".45"/>
-<g stroke="#ADA79C"><rect x="294" y="58" width="16" height="16" rx="3"/><rect x="314" y="58" width="16" height="16" rx="3"/><rect x="294" y="78" width="16" height="16" rx="3"/><rect x="314" y="78" width="16" height="16" rx="3"/><rect x="294" y="98" width="16" height="16" rx="3"/><rect x="314" y="98" width="16" height="16" rx="3"/></g>
-<rect x="314" y="98" width="16" height="16" rx="3" fill="#7FCBC0" stroke="none"/>
-<path d="M296 50h20" stroke="#ADA79C"/>
+<clipPath id="c"><rect width="360" height="200" rx="28"/></clipPath>
+<g clip-path="url(#c)">
+  <rect width="360" height="200" rx="28" fill="#172322"/>
+  <path d="M386.5,80.0 L386.4,86.1 L386.0,92.1 L385.1,98.1 L383.5,104.0 L381.2,109.6 L378.2,114.9 L374.5,119.7 L370.2,124.0 L365.5,127.8 L360.4,130.9 L355.1,133.6 L349.8,135.8 L344.5,137.5 L339.2,138.9 L334.1,140.0 L329.2,140.9 L324.3,141.5 L319.7,142.0 L315.2,142.4 L310.8,142.6 L306.5,142.8 L302.3,142.9 L298.1,142.9 L294.0,142.9 L289.9,142.9 L285.7,142.9 L281.5,142.8 L277.2,142.6 L272.8,142.4 L268.3,142.0 L263.7,141.5 L258.8,140.9 L253.9,140.0 L248.8,138.9 L243.5,137.5 L238.2,135.8 L232.9,133.6 L227.6,130.9 L222.5,127.8 L217.8,124.0 L213.5,119.7 L209.8,114.9 L206.8,109.6 L204.5,104.0 L202.9,98.1 L202.0,92.1 L201.6,86.1 L201.5,80.0 L201.6,73.9 L202.0,67.9 L202.9,61.9 L204.5,56.0 L206.8,50.4 L209.8,45.1 L213.5,40.3 L217.8,36.0 L222.5,32.2 L227.6,29.1 L232.9,26.4 L238.2,24.2 L243.5,22.5 L248.8,21.1 L253.9,20.0 L258.8,19.1 L263.7,18.5 L268.3,18.0 L272.8,17.6 L277.2,17.4 L281.5,17.2 L285.7,17.1 L289.9,17.1 L294.0,17.1 L298.1,17.1 L302.3,17.1 L306.5,17.2 L310.8,17.4 L315.2,17.6 L319.7,18.0 L324.3,18.5 L329.2,19.1 L334.1,20.0 L339.2,21.1 L344.5,22.5 L349.8,24.2 L355.1,26.4 L360.4,29.1 L365.5,32.2 L370.2,36.0 L374.5,40.3 L378.2,45.1 L381.2,50.4 L383.5,56.0 L385.1,61.9 L386.0,67.9 L386.4,73.9 Z" fill="#1A4D47" opacity="0.82"/>
+  <rect x="22" y="22" width="102" height="24" rx="12" fill="#1A4D47"/>
+  <text x="73.0" y="38" text-anchor="middle" font-family="'Google Sans','Google Sans Text',Roboto,'Segoe UI',system-ui,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#7CE0D3">WI-FI SYNC</text>
+  <text x="22" y="92" font-family="'Google Sans','Google Sans Text',Roboto,'Segoe UI',system-ui,sans-serif" font-size="28" font-weight="800" letter-spacing="-0.6" fill="#E2E4DA">PhoneBackup</text>
+  <g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="212" y="42" width="40" height="76" rx="11" fill="#172322" stroke="#E2E4DA"/>
+<path d="M225 49h14M224 110h16" stroke="#E2E4DA" opacity=".6"/>
+<path d="M260 70q8 10 0 20M269 63q14 17 0 34M278 56q20 24 0 48" stroke="#7CE0D3" stroke-width="2"/>
+<rect x="288" y="42" width="48" height="84" rx="10" fill="#172322" stroke="#E2E4DA" opacity=".65"/>
+<g stroke="#E2E4DA"><rect x="294" y="58" width="16" height="16" rx="4"/><rect x="314" y="58" width="16" height="16" rx="4"/><rect x="294" y="78" width="16" height="16" rx="4"/><rect x="314" y="78" width="16" height="16" rx="4"/><rect x="294" y="98" width="16" height="16" rx="4"/><rect x="314" y="98" width="16" height="16" rx="4"/></g>
+<rect x="314" y="98" width="16" height="16" rx="4" fill="#7CE0D3" stroke="none"/>
+  </g>
+  <text x="22" y="172" font-family="'Google Sans','Google Sans Text',Roboto,'Segoe UI',system-ui,sans-serif" font-size="15.5" font-weight="500" fill="#B9C3B4">Wi-Fi sync. Private albums.</text>
 </g>
-</g>
-<path d="M24 146h312" stroke="#343843" stroke-width="1.2"/>
-<text x="24" y="176" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="19" fill="#ADA79C">Wi-Fi sync. Private albums.</text>
+<rect x="0.75" y="0.75" width="358.5" height="198.5" rx="28" fill="none" stroke="#2E382C" stroke-width="1.5"/>
 </svg>

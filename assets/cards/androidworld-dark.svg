@@ -1,19 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="AndroidWorld: Desktop ADB studio + MCP.">
-<rect x=".75" y=".75" width="358.5" height="198.5" rx="14" fill="#141A23" stroke="#343843" stroke-width="1.5"/>
-<text x="24" y="62" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#EEE9DF">Android</text>
-<text x="24" y="100" font-family="Georgia,'Times New Roman',serif" font-size="34" font-style="italic" fill="#92B6EA">World</text>
-<g fill="#ADA79C" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-<g fill="none">
-<rect x="206" y="34" width="96" height="74" rx="7" stroke="#ADA79C"/>
-<path d="M206 49h96" stroke="#ADA79C" opacity=".5"/>
-<circle cx="215" cy="42" r="1.8"/><circle cx="223" cy="42" r="1.8"/><circle cx="231" cy="42" r="1.8"/>
-<path d="M218 64l9 8-9 8M235 82h22" stroke="#92B6EA" stroke-width="2"/>
-<path d="M218 96h56" stroke="#ADA79C" opacity=".4"/>
-<rect x="292" y="62" width="40" height="70" rx="8" fill="#141A23" stroke="#ADA79C"/>
-<path d="M305 69h14M304 124h16" stroke="#ADA79C" opacity=".6"/>
-<circle cx="312" cy="97" r="8" stroke="#92B6EA"/><circle cx="312" cy="97" r="2.5" fill="#92B6EA" stroke="none"/>
+<clipPath id="c"><rect width="360" height="200" rx="28"/></clipPath>
+<g clip-path="url(#c)">
+  <rect width="360" height="200" rx="28" fill="#18202B"/>
+  <path d="M381.3,80.0 L380.7,85.7 L378.8,91.2 L375.8,96.3 L371.9,100.9 L367.3,104.9 L362.4,108.3 L357.3,111.2 L352.3,113.7 L347.7,115.9 L343.6,118.0 L340.0,120.3 L336.9,122.9 L334.3,126.0 L332.0,129.6 L329.9,133.7 L327.7,138.3 L325.2,143.3 L322.3,148.4 L318.9,153.3 L314.9,157.9 L310.3,161.8 L305.2,164.8 L299.7,166.7 L294.0,167.3 L288.3,166.7 L282.8,164.8 L277.7,161.8 L273.1,157.9 L269.1,153.3 L265.7,148.4 L262.8,143.3 L260.3,138.3 L258.1,133.7 L256.0,129.6 L253.7,126.0 L251.1,122.9 L248.0,120.3 L244.4,118.0 L240.3,115.9 L235.7,113.7 L230.7,111.2 L225.6,108.3 L220.7,104.9 L216.1,100.9 L212.2,96.3 L209.2,91.2 L207.3,85.7 L206.7,80.0 L207.3,74.3 L209.2,68.8 L212.2,63.7 L216.1,59.1 L220.7,55.1 L225.6,51.7 L230.7,48.8 L235.7,46.3 L240.3,44.1 L244.4,42.0 L248.0,39.7 L251.1,37.1 L253.7,34.0 L256.0,30.4 L258.1,26.3 L260.3,21.7 L262.8,16.7 L265.7,11.6 L269.1,6.7 L273.1,2.1 L277.7,-1.8 L282.8,-4.8 L288.3,-6.7 L294.0,-7.3 L299.7,-6.7 L305.2,-4.8 L310.3,-1.8 L314.9,2.1 L318.9,6.7 L322.3,11.6 L325.2,16.7 L327.7,21.7 L329.9,26.3 L332.0,30.4 L334.3,34.0 L336.9,37.1 L340.0,39.7 L343.6,42.0 L347.7,44.1 L352.3,46.3 L357.3,48.8 L362.4,51.7 L367.3,55.1 L371.9,59.1 L375.8,63.7 L378.8,68.8 L380.7,74.3 Z" fill="#1F3B63" opacity="0.82"/>
+  <rect x="22" y="22" width="102" height="24" rx="12" fill="#1F3B63"/>
+  <text x="73.0" y="38" text-anchor="middle" font-family="'Google Sans','Google Sans Text',Roboto,'Segoe UI',system-ui,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8EC5FF">MCP STUDIO</text>
+  <text x="22" y="92" font-family="'Google Sans','Google Sans Text',Roboto,'Segoe UI',system-ui,sans-serif" font-size="28" font-weight="800" letter-spacing="-0.6" fill="#E2E4DA">AndroidWorld</text>
+  <g fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<rect x="210" y="34" width="92" height="70" rx="12" fill="#18202B" stroke="#E2E4DA"/>
+<path d="M210 49h92" stroke="#E2E4DA" opacity=".45"/>
+<circle cx="220" cy="42" r="2" fill="#E2E4DA" stroke="none"/>
+<circle cx="228" cy="42" r="2" fill="#E2E4DA" stroke="none"/>
+<path d="M222 64l9 8-9 8M239 81h22" stroke="#8EC5FF" stroke-width="2.2"/>
+<rect x="292" y="60" width="40" height="68" rx="11" fill="#18202B" stroke="#E2E4DA"/>
+<path d="M305 68h14M304 120h16" stroke="#E2E4DA" opacity=".6"/>
+<circle cx="312" cy="94" r="8" stroke="#8EC5FF" stroke-width="1.8"/>
+<circle cx="312" cy="94" r="2.8" fill="#8EC5FF" stroke="none"/>
+  </g>
+  <text x="22" y="172" font-family="'Google Sans','Google Sans Text',Roboto,'Segoe UI',system-ui,sans-serif" font-size="15.5" font-weight="500" fill="#B9C3B4">Desktop ADB studio + MCP.</text>
 </g>
-</g>
-<path d="M24 146h312" stroke="#343843" stroke-width="1.2"/>
-<text x="24" y="176" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="19" fill="#ADA79C">Desktop ADB studio + MCP.</text>
+<rect x="0.75" y="0.75" width="358.5" height="198.5" rx="28" fill="none" stroke="#2E382C" stroke-width="1.5"/>
 </svg>

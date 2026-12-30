@@ -1,22 +1,45 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-editorial-dark.svg"><img alt="Raghav Satyadev, Android and On-Device AI. 10+ years Android, Compose Multiplatform, local AI" src="assets/hero-editorial-light.svg" width="100%"></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img alt="Hi, I'm Raghav Satyadev, Senior Android Engineer building on-device AI" src="assets/hero-light.svg" width="900" />
+</picture>
 
-<p>
-I build Android and Compose Multiplatform apps for phones, desktops, TVs and watches.<br>
-Lately with AI that runs on your own machine.
-</p>
-
-<p>
-<a href="https://raghavsatyadev.github.io/"><b>Portfolio</b></a> ·
-<a href="https://www.linkedin.com/in/rjsatyadev/"><b>LinkedIn</b></a> ·
-<a href="https://raghavsatyadev.github.io/blog/"><b>Blog</b></a> ·
-<a href="https://www.upwork.com/freelancers/rjsatyadev"><b>Upwork</b></a>
-</p>
+<a href="https://raghavsatyadev.github.io/"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="48" /></a>&nbsp;<a href="https://www.linkedin.com/in/rjsatyadev/"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="48" /></a>&nbsp;<a href="https://raghavsatyadev.github.io/blog/"><img alt="Blog" src="assets/btn-blog.svg" height="48" /></a>&nbsp;<a href="https://www.upwork.com/freelancers/rjsatyadev"><img alt="Upwork" src="assets/btn-upwork.svg" height="48" /></a>
 
 </div>
 
-## Featured projects
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### About me
+
+I build Android apps, and lately the **on-device LLM** assistants that run inside them. At
+[Infocusp](https://www.infocusp.com/) I work on the chat and voice UI and on-device tools of a consumer voice assistant, plus
+the Python pipelines that evaluate it. I work **AI-first**: agentic workflows that reproduce, fix and
+verify bugs on real devices.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img alt="10 years of Android; 3.1k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)" src="assets/stats-light.svg" width="900" />
+</picture>
+
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
+</picture>
+</div>
+
+### Featured projects
 
 <table>
 <tr>
@@ -49,21 +72,14 @@ Lately with AI that runs on your own machine.
 </tr>
 </table>
 
-## About me
-
-I build Android apps, and lately the **on-device LLM** assistants that run inside them. At
-[Infocusp](https://www.infocusp.com/) I work on the chat and voice UI and on-device tools of a consumer voice assistant, plus
-the Python pipelines that evaluate it. I work **AI-first**: agentic workflows that reproduce, fix and
-verify bugs on real devices.
-
-<p align="center">
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img alt="10 years of Android; 3.1k+ commits with AI agents since September 2026 (Claude Code, Antigravity, now T3 Code)" src="assets/stats-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <img alt="" src="assets/divider-light.svg" width="900" />
 </picture>
-</p>
+</div>
 
-## Compose Multiplatform and Android apps
+### Compose Multiplatform and Android apps
 
 Each has installable builds on GitHub Releases.
 
